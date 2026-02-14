@@ -1,6 +1,6 @@
 # DIY-CoreXY-3D-Printer
 My homemade wooden enclosed CoreXY 3D printer. 
-### **/!\ UNDER DEVELOPMENT /!\\**
+### **⚠️ UNDER DEVELOPMENT ⚠️**
 
 **Printer Capabilities:**
 - Max speed: 2000 mm/s
