@@ -19,8 +19,8 @@ It uses two separate power supplies: 120 W and 480 W. The 120 W supply powers th
 - BAMBU LAB X1/X1C hotend
 - TENSTAR ROBOT LJ12A3-4-Z/BX induction sensor
 - BIGTREETECH S2DW accelerometer (to reduce ghosting)
-- SUNON MF50152VX-1L01C-s99 1.95 W PWM nozzle fan
-- SUNON KDE2405PFB1-8 1 W heater fan
+- SUNON MF50152VX-1L01C-s99 1.95W nozzle fan
+- SUNON KDE2405PFB1-8 1W heater fan
 
 **Structure:**
 I use an 18 mm thick wooden frame measuring 400 mm × 400 mm × 400 mm.
