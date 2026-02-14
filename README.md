@@ -16,6 +16,9 @@ The printer has a 300 mm × 300 mm × 300 mm print area. It uses a CoreXY system
 **Electronics:**
 It uses two separate power supplies: 120 W and 480 W. The 120 W supply powers the BIGTREETECH Octopus v1.1 and the Raspberry Pi 4 (4 GB RAM), while the 480 W supply powers all four Nema17 motors and the heated bed. I use a BIGTREETECH relay V1.2 to turn the 480 W power supply on and off.
 
+**Software:**
+I chose Klipper with Fluidd to run my printer.
+
 **Print Head:**
 - BAMBU LAB X1/X1C hotend
 - TENSTAR ROBOT LJ12A3-4-Z/BX induction sensor
