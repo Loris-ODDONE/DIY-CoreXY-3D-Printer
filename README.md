@@ -11,7 +11,7 @@ My homemade wooden enclosed CoreXY 3D printer.
 - Max chamber temperature: 60°C
 
 **Movement:**
-The printer has a 300 mm × 300 mm × 280 mm print area. It uses a CoreXY system for motion.
+The printer has a 300 mm × 300 mm × 300 mm print area. It uses a CoreXY system for motion.
 
 **Electronics:**
 It uses two separate power supplies: 120 W and 480 W. The 120 W supply powers the BIGTREETECH Octopus v1.1 and the Raspberry Pi 4 (4 GB RAM), while the 480 W supply powers all four Nema17 motors and the heated bed. I use a BIGTREETECH relay V1.2 to turn the 480 W power supply on and off.
@@ -27,4 +27,4 @@ I chose Klipper with Fluidd to run my printer.
 - SUNON KDE2405PFB1-8 1W heater fan
 
 **Structure:**
-I use an 18 mm thick wooden frame measuring 456 mm × 432 mm × 400 mm.
+I use an 19 mm thick wooden frame measuring 494 mm × 470 mm × 578 mm.
