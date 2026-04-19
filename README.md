@@ -14,7 +14,7 @@ My homemade wooden enclosed CoreXY 3D printer.
 The printer has a 300 mm × 300 mm × 300 mm print area. It uses a CoreXY system for motion.
 
 **Electronics:**
-It uses two separate power supplies: 30W / 5V and 480W / 24V. The 5V supply powers the Raspberry Pi 4 (4 GB RAM), while the 480 W supply powers all four Nema17 motors and the BIGTREETECH Octopus v1.1. The 750W bed is powered by a SSR. I use a BIGTREETECH relay V1.2 to turn the 480 W power supply on and off.
+It uses two separate power supplies: 30W / 5V and 480W / 24V. The 5V supply powers the Raspberry Pi 4 (4 GB RAM), while the 24V supply powers all four Nema17 motors and the BIGTREETECH Octopus v1.1. The 750W bed is powered by a SSR. I use a BIGTREETECH relay V1.2 to turn the 24V power supply on and off.
 
 **Software:**
 I chose Klipper with Fluidd to run my printer.
