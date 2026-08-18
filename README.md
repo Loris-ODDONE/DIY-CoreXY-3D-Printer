@@ -30,5 +30,5 @@ I chose Klipper with Mainsail to run my printer.
 I use an 19 mm thick wooden frame measuring 494 mm × 470 mm × 578 mm.
 
 <p align="center">
-  <img src="Electronic/Electrical circuit diagram.png" width="auto" alt="Logo">
+  <img src="Electronic/Electrical circuit diagram.png" width="70%" alt="Electronic">
 </p>
