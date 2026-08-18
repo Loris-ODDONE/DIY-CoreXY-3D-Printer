@@ -29,6 +29,6 @@ I chose Klipper with Mainsail to run my printer.
 **Structure:**
 I use an 19 mm thick wooden frame measuring 494 mm × 470 mm × 578 mm.
 
-![Logo du projet](Electronic/Electrical circuit diagram.png)
-
-<b>Texte en gras</b> et <i>texte en italique</i>.
+<p align="center">
+  <img src="Electronic/Electrical circuit diagram.png" width="auto" alt="Logo">
+</p>
