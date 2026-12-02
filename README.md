@@ -2,6 +2,10 @@
 
 Voici mon imprimante 3D CoreXY faite maison, pour imprimer à chaud (PP, ABS, PETG). La V1, en contreplaqué, est celle avec laquelle j'imprime aujourd'hui. Je prépare la V2, en profilé aluminium, à partir de ce que la V1 m'a appris. Je décris ici comment elles sont faites, pourquoi j'ai fait ces choix, et ce qui a posé problème.
 
+<p align="center">
+  <img src="Pictures/20261201_165849.jpg" width="500">
+</p>
+
 ## Les deux versions en bref
 
 |  | V1 (actuelle) | V2 (en préparation) |
