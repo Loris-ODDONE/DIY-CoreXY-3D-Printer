@@ -82,8 +82,8 @@ Pour l'input shaper, l'accéléromètre est monté à l'envers, avec l'axe X du 
 
 | Axe | Config actuelle |
 | --- | --- |
-| X | 2hump\_ei à 106,4 Hz |
-| Y | mzv à 57,6 Hz |
+| X | ei à 102 Hz |
+| Y | mzv à 56 Hz |
 
 <p align="center">
   <img src="Pictures/shaper_calibrate_x.png" width="49%">
