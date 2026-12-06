@@ -1,4 +1,4 @@
-# Imprimante 3D CoreXY haute température
+# Imprimante 3D CoreXY DIY
 
 Voici mon imprimante 3D CoreXY faite maison, pour imprimer à chaud (PP, ABS, PETG). La V1, en contreplaqué, est celle avec laquelle j'imprime aujourd'hui. Je prépare la V2, en profilé aluminium, à partir de ce que la V1 m'a appris. Je décris ici comment elles sont faites, pourquoi j'ai fait ces choix, et ce qui a posé problème.
 
@@ -85,7 +85,10 @@ Pour l'input shaper, l'accéléromètre est monté à l'envers, avec l'axe X du 
 | X | 2hump\_ei à 106,4 Hz |
 | Y | mzv à 57,6 Hz |
 
-*Photos des courbes sorties par l'imprimante à ajouter.*
+<p align="center">
+  <img src="Pictures/shaper_calibrate_x.png" width="49%">
+  <img src="Pictures/shaper_calibrate_y.png" width="49%">
+</p>
 
 ### Problèmes rencontrés et pistes pour la V2
 
