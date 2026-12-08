@@ -1,9 +1,9 @@
 <div align="right">
   <a href="V2.md">
-    <img src="https://img.shields.io/badge/EN-English-C74646?style=flat" alt="English">
+    <img src="https://img.shields.io/badge/EN-English-C74646?style=for-the-badge" alt="English">
   </a>
   <a href="V2_FR.md">
-    <img src="https://img.shields.io/badge/FR-Français-2563A6?style=flat" alt="Français">
+    <img src="https://img.shields.io/badge/FR-Français-2563A6?style=for-the-badge" alt="Français">
   </a>
 </div>
 
