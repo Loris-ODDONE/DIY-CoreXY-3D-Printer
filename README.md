@@ -1,4 +1,11 @@
-English | Français
+<div align="right">
+  <a href="README.md">
+    <img src="https://img.shields.io/badge/EN-English-252525?style=for-the-badge" alt="English">
+  </a>
+  <a href="README_FR.md">
+    <img src="https://img.shields.io/badge/FR-Français-252525?style=for-the-badge" alt="Français">
+  </a>
+</div>
 
 # Imprimante 3D CoreXY DIY
 
