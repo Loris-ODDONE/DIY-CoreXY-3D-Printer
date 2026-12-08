@@ -1,4 +1,11 @@
-English | Français
+<div align="right">
+  <a href="V1.md">
+    <img src="https://img.shields.io/badge/EN-English-252525?style=for-the-badge" alt="English">
+  </a>
+  <a href="V1_FR.md">
+    <img src="https://img.shields.io/badge/FR-Français-252525?style=for-the-badge" alt="Français">
+  </a>
+</div>
 
 # V1 : le caisson en contreplaqué
 
