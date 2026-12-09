@@ -7,7 +7,7 @@
   </a>
 </div>
 
-# V1 : le caisson en contreplaqué
+# V1 : Le caisson en contreplaqué
 
 La V1 est la version avec laquelle j'imprime aujourd'hui. C'est un caisson fermé en contreplaqué, avec une cinématique CoreXY. Cette page détaille ses caractéristiques, ses composants et la façon dont je l'ai construite, avec les problèmes que j'ai rencontrés. Pour la V2, voir V2.
 
