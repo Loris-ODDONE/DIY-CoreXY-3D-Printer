@@ -7,8 +7,6 @@
   </a>
 </div>
 
-# /!\ En progrès
-
 # Imprimante 3D CoreXY DIY
 
 Une imprimante 3D CoreXY que j'ai conçue et construite moi-même pour imprimer à chaud. La V1, en contreplaqué, imprime déjà de l'ABS et du PETG. La V2, en profilé aluminium, est en préparation.
@@ -18,7 +16,7 @@ Une imprimante 3D CoreXY que j'ai conçue et construite moi-même pour imprimer 
 </p>
 
 <p align="center">
-  <video src="Video/timelapse_eds_PLA_2h11m.gcode_20261129_2033.mp4" width="500" controls></video>
+  <video src="Video/timelapse_eds_PLA_2h11m.gif" width="500" controls></video>
 </p>
 
 **Chiffres clés de la V1**
