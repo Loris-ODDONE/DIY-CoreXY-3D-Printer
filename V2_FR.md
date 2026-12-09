@@ -13,8 +13,6 @@ La V2 est la version en préparation de mon imprimante 3D CoreXY : un cadre en p
 
 Je garde quelques objectifs en tête : limiter la masse de la tête, utiliser des composants standards quand les fabriquer n'apporte rien, garder tout démontable et ne pas ajouter de complexité sans gain réel.
 
-*\[Image suggérée : rendu ou capture de la CAO de la V2 (vue d'ensemble), puis une vue éclatée ou un gros plan sur les angles arrière avec les moteurs.\]*
-
 ## Tableau des caractéristiques
 
 ### Structure et mécanique
@@ -104,8 +102,6 @@ Sur la V1, les deux moteurs sont à l'avant, dans le caisson chauffé, et ils ch
 Les pièces du croisement de courroies auraient pu être en nylon ou en PA-CF, mais le PA est sensible à l'humidité et risque de se déformer à long terme sous contrainte. Je prendrai de l'ASA à la place.
 
 Pour le guidage, j'inverse la répartition de la V1 : le rail le plus gros passe au centre, et les rails plus petits et plus longs vont sur les côtés.
-
-*\[Image suggérée : schéma simple de l'angle arrière vu de dessus, avec la paroi en escalier, le moteur à l'extérieur et la flèche d'air qui tourne à 90°.\]*
 
 ### L'électronique
 
