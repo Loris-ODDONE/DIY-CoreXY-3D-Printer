@@ -11,7 +11,9 @@
 
 La V1 est la version avec laquelle j'imprime aujourd'hui. C'est un caisson fermé en contreplaqué, avec une cinématique CoreXY. Cette page détaille ses caractéristiques, ses composants et la façon dont je l'ai construite, avec les problèmes que j'ai rencontrés. Pour la V2, voir V2.
 
-*\[Image suggérée : photo d'ensemble de la V1, puis une photo de l'intérieur du caisson (tête, moteurs, plateau) et une du compartiment électronique.\]*
+<p align="center">
+  <img src="Pictures/20261201_170026.jpg" width="500">
+</p>
 
 ## Tableau des caractéristiques
 
@@ -116,7 +118,9 @@ Cette liste donne les modèles et les références. Les caractéristiques (puiss
 
 Avant la V1, j'ai commencé par un simple cadre CoreXY pour tester le concept. Ces tout premiers essais ont atteint 20 000 mm/s². Ce cadre fait partie intégrante du processus de conception : il m'a permis de me familiariser avec le CoreXY et d'imprimer mes premières pièces.
 
-*\[Photo ou vidéo à ajouter : le premier cadre CoreXY.\]*
+<p align="center">
+  <img src="Pictures/test_prototype_1.png" width="500">
+</p>
 
 ### La structure
 
@@ -152,7 +156,9 @@ Le 230 V ajoute des contraintes de sécurité. Au début, le plateau n'était pa
 
 Je fais tourner Klipper. J'ai commencé avec Fluidd puis je suis passé à Mainsail : les deux se ressemblent, mais je préfère Mainsail. Je découpe les pièces avec OrcaSlicer et je partage la configuration que j'ai créée pour mon imprimante.
 
-*\[Lien à ajouter : la configuration OrcaSlicer de l'imprimante.\]*
+<p align="center">
+  <img src="Pictures/Img_mainsail.png" width="800">
+</p>
 
 ### La tête et le refroidissement
 
@@ -189,12 +195,13 @@ Pour l'input shaper, j'utilise un accéléromètre qui m'aide à réduire le gho
 | X | 2hump\_ei à 115,2 Hz |
 | Y | mzv à 56 Hz |
 
-*\[Images existantes à garder : `Pictures/shaper_calibrate_x.png` et `Pictures/shaper_calibrate_y.png`, côte à côte (49 % chacune).\]*
+<div align="center">
+  <img src="Pictures/shaper_calibrate_x.png" width="48%">
+  <img src="Pictures/shaper_calibrate_y.png" width="48%">
+</div>
 
 ### Bilan
 
 Ce qui marche : un caisson qui monte à 70 °C avec seulement les moteurs à l'intérieur, un plateau qui monte à 180 °C, une impression à 200 mm/s et deux matériaux imprimés (ABS, PETG).
 
 Ce qui reste limité : les vibrations des moteurs qui passent dans le caisson, un plateau qui peut s'incliner, un homing sans capteur qui ne détecte pas un blocage de la buse et des moteurs qui chauffent à 12 000 mm/s².
-
-*\[Image suggérée : un benchy ou une pièce imprimée sur la V1, pour illustrer le résultat.\]*
