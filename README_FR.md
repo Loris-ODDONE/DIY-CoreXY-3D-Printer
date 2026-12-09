@@ -11,7 +11,10 @@
 
 Une imprimante 3D CoreXY que j'ai conçue et construite moi-même pour imprimer à chaud. La V1, en contreplaqué, imprime déjà de l'ABS et du PETG. La V2, en profilé aluminium, est en préparation.
 
-*\[Image à ajouter : photo principale de l'imprimante, `Pictures/20261201_165849.jpg`, puis un GIF ou une courte vidéo d'une impression en cours (caisson fermé, tête en mouvement).\]*
+<div align="center">
+  <img src="Pictures/20261201_165849.jpg" width="48%" alt="Imprimante 3D CoreXY DIY – V1">
+  <img src="Video/timelapse_eds_PLA_2h11m.gif" width="48%" alt="Timelapse d'une impression 3D">
+</div>
 
 **Chiffres clés de la V1**
 
@@ -29,13 +32,13 @@ Je voulais une imprimante qui imprime à chaud, dessinée et construite par mes 
 
 Un caisson fermé en contreplaqué de 19 mm, avec un caisson chauffé et un plateau de 750 W en 230 V. C'est la version avec laquelle j'imprime aujourd'hui. Voir le détail : V1
 
-*\[Image à ajouter : photo de l'intérieur du caisson (tête, moteurs, plateau).\]*
+<p align="center">
+  <img src="Pictures/20260808_125403.jpg" width="500">
+</p>
 
 ### V2 : profilé aluminium
 
 Un cadre en profilé aluminium, des moteurs sortis du caisson chauffé et refroidis par des ventilateurs, un plateau sur trois axes et une filtration de l'air. Elle est en préparation. Voir le détail : V2
-
-*\[Image à ajouter : rendu ou capture de la CAO de la V2 (vue d'ensemble).\]*
 
 |  | V1 (actuelle) | V2 (en préparation) |
 | --- | --- | --- |
@@ -54,9 +57,9 @@ Un cadre en profilé aluminium, des moteurs sortis du caisson chauffé et refroi
 - **Un input shaper réglé avec un accéléromètre**, pour limiter le ghosting à haute vitesse.
 - **Un classifieur d'échec d'impression** qui analyse la pièce pour estimer l'avancement et détecter un échec (voir plus bas).
 
-*\[Images existantes à garder : `Pictures/shaper_calibrate_x.png` et `Pictures/shaper_calibrate_y.png`, côte à côte (49 % chacune).\]*
-
-*\[Images suggérées : 1) un benchy imprimé, à côté de l'imprimante ; 2) une capture de l'interface Mainsail pendant une impression ; 3) un schéma simple de l'alimentation (5 V / 24 V / 230 V + SSR).\]*
+<p align="center">
+  <img src="Pictures/Img_mainsail.png" width="800">
+</p>
 
 ## Pour aller plus loin
 
@@ -67,5 +70,3 @@ Un cadre en profilé aluminium, des moteurs sortis du caisson chauffé et refroi
 
 - **Séchage de filament « en ligne »** (projet GitHub séparé, preuve de concept en cours) : l'air du ventilateur du radiateur, légèrement chauffé, est envoyé vers le tube PTFE du filament au lieu d'être évacué, puis l'air humide ressort par le filtre, s'il y en a un.
 - **Classifieur d'avancement et d'échec d'impression** : un modèle PyTorch (transfer learning sur MobileNetV3) et un modèle YOLO séparé (AI\_Piece\_Locator) qui détecte la pièce et zoome dessus. Les images d'entraînement sont rangées chacune dans son dossier, avec un `label.json` qui donne sa classe.
-
-*\[Image suggérée : un exemple de détection (une image avec la pièce encadrée par le modèle YOLO, et la classe prédite).\]*
