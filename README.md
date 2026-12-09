@@ -33,7 +33,7 @@ Je voulais une imprimante qui imprime à chaud, dessinée et construite par mes 
 Un caisson fermé en contreplaqué de 19 mm, avec un caisson chauffé et un plateau de 750 W en 230 V. C'est la version avec laquelle j'imprime aujourd'hui. Voir le détail : V1
 
 <p align="center">
-  <img src="Pictures/20260808_125403.jpg">
+  <img src="Pictures/20260808_125403.jpg" width="500">
 </p>
 
 ### V2 : profilé aluminium
