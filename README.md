@@ -1,4 +1,4 @@
-<div align="right">
+ <div align="right">
   <a href="README.md">
     <img src="https://img.shields.io/badge/EN-English-C74646?style=for-the-badge" alt="English">
   </a>
@@ -6,68 +6,71 @@
     <img src="https://img.shields.io/badge/FR-Français-2563A6?style=for-the-badge" alt="Français">
   </a>
 </div>
- 
-# Imprimante 3D CoreXY DIY
- 
-Une imprimante 3D CoreXY que j'ai conçue et construite moi-même pour imprimer à chaud. La V1, en contreplaqué, imprime déjà de l'ABS et du PETG. La V2, en profilé aluminium, est en préparation.
- 
+
+# DIY CoreXY 3D Printer
+
+A CoreXY 3D printer that I designed and built myself for high-temperature printing. V1, made from plywood, already prints ABS and PETG. V2, built with aluminum extrusions, is currently in development.
+
 <div align="center">
-  <img src="Pictures/20261201_165849.jpg" width="48%" alt="Imprimante 3D CoreXY DIY – V1">
-  <img src="Video/timelapse_eds_PLA_2h11m.gif" width="48%" alt="Timelapse d'une impression 3D">
+  <img src="Pictures/20261201_165849.jpg" width="48%" alt="DIY CoreXY 3D Printer – V1">
+  <img src="Video/timelapse_eds_PLA_2h11m.gif" width="48%" alt="3D printing timelapse">
 </div>
- 
-**Chiffres clés de la V1**
- 
-| Caisson chauffé | Plateau | Vitesse d'impression | Accélération max | Matériaux |
+
+**V1 Key Specifications**
+
+| Heated chamber | Build plate | Printing speed | Max. acceleration | Materials |
 | --- | --- | --- | --- | --- |
-| **70 °C** | **180 °C** | **200 mm/s** | **12 000 mm/s²** | **ABS, PETG** |
- 
-## Le projet
- 
-Je voulais une imprimante qui imprime à chaud, dessinée et construite par mes soins, que je puisse faire évoluer. Je documente ici chaque version, avec ce qui a marché et ce qui n'a pas marché. L'imprimante tourne sous Klipper, avec un Raspberry Pi 4 et une carte BigTreeTech Octopus.
- 
-## Deux versions
- 
-### V1 : contreplaqué
- 
-Un caisson fermé en contreplaqué de 19 mm, avec un caisson chauffé et un plateau de 750 W en 230 V. C'est la version avec laquelle j'imprime aujourd'hui. Voir le détail : [V1](V1.md)
- 
+| **70 °C** | **180 °C** | **200 mm/s** | **12,000 mm/s²** | **ABS, PETG** |
+
+## The Project
+
+I wanted a high-temperature 3D printer that I could design and build myself, while also leaving room for future upgrades. This repository documents each version, including what worked and what didn't. The printer runs Klipper on a Raspberry Pi 4, with a BigTreeTech Octopus mainboard.
+
+## Two Versions
+
+### V1: Plywood
+
+A fully enclosed printer built from 19 mm plywood, featuring a heated chamber and a 750 W, 230 V heated bed. This is the version I currently use for printing.
+
+See the full details: [V1](V1.md)
+
 <p align="center">
   <img src="Pictures/20260808_125403.jpg" width="500">
 </p>
- 
-### V2 : profilé aluminium
- 
-Un cadre en profilé aluminium, des moteurs sortis du caisson chauffé et refroidis par des ventilateurs, un plateau sur trois axes et une filtration de l'air. Elle est en préparation. Voir le détail : [V2](V2.md)
- 
-|  | V1 (actuelle) | V2 (en préparation) |
+
+### V2: Aluminum Extrusions
+
+An aluminum extrusion frame, with the motors moved outside the heated chamber and cooled by fans, a three-motor Z-axis and an air filtration system. Currently in development.
+
+See the full details: [V2](V2.md)
+
+|  | V1 (current) | V2 (in development) |
 | --- | --- | --- |
-| Structure | Contreplaqué 19 mm | Profilé aluminium |
-| Parois | Contreplaqué | Polycarbonate et ACM |
-| Moteurs CoreXY | Dans le caisson | Hors du caisson, dans les angles arrière |
-| Axe Z | 2 tiges filetées | 3 moteurs avec tige filetée |
-| Homing et palpage | Sensorless homing, capteur à induction | Fins de course physiques, buse au contact du plateau |
-| Filtration | Non | Oui |
-| Changement de buse | Non | Plusieurs buses à terme |
- 
-## Points techniques marquants
- 
-- **Un caisson chauffé à 70 °C où seuls les moteurs sont à l'intérieur.** L'électronique reste à part, dans un compartiment refroidi.
-- **Un plateau 230 V de 750 W piloté par un relais statique.** Le Raspberry Pi, toujours allumé, peut allumer et éteindre toute l'imprimante à distance.
-- **Un input shaper réglé avec un accéléromètre**, pour limiter le ghosting à haute vitesse.
-- **Un classifieur d'échec d'impression** qui analyse la pièce pour estimer l'avancement et détecter un échec (voir plus bas).
- 
+| Frame | 19 mm plywood | Aluminum extrusions |
+| Panels | Plywood | Polycarbonate and ACM |
+| CoreXY motors | Inside the chamber | Outside the chamber, in the rear corners |
+| Z-axis | 2 lead screws | 3 motors with lead screws |
+| Homing and probing | Sensorless homing, inductive probe | Physical endstops, nozzle-contact bed probing |
+| Filtration | No | Yes |
+| Nozzle changing | No | Multiple nozzles planned |
+
+## Key Technical Features
+
+- **A heated chamber capable of reaching 70 °C, with only the motors inside.** The electronics are kept separate in a cooled compartment.
+- **A 750 W, 230 V heated bed controlled by a solid-state relay (SSR).** The Raspberry Pi stays powered on and can remotely switch the entire printer on and off.
+- **Input Shaper calibrated using an accelerometer**, to reduce ghosting at high printing speeds.
+- **A print progress and failure detection system** that analyzes the printed part to estimate progress and detect failed prints (see below).
+
 <p align="center">
   <img src="Pictures/Img_mainsail.png" width="800">
 </p>
- 
-## Pour aller plus loin
- 
-- [V1](V1.md) : le caisson en contreplaqué : caractéristiques, composants référencés et historique de construction.
-- [V2](V2.md) : le profilé aluminium : même plan, pour la version en préparation.
- 
-## Projets complémentaires
- 
-- **Séchage de filament « en ligne »** (projet GitHub séparé, preuve de concept en cours) : l'air du ventilateur du radiateur, légèrement chauffé, est envoyé vers le tube PTFE du filament au lieu d'être évacué, puis l'air humide ressort par le filtre, s'il y en a un.
-- **Classifieur d'avancement et d'échec d'impression** : un modèle PyTorch (transfer learning sur MobileNetV3) et un modèle YOLO séparé (AI\_Piece\_Locator) qui détecte la pièce et zoome dessus. Les images d'entraînement sont rangées chacune dans son dossier, avec un `label.json` qui donne sa classe.
- 
+
+## Further Details
+
+- [V1](V1.md): The plywood enclosure — specifications, referenced components and construction history.
+- [V2](V2.md): The aluminum extrusion version — the same documentation structure for the version currently in development.
+
+## Related Projects
+
+- **In-line filament drying** (separate GitHub project, proof of concept in progress): Slightly heated air from the hotend heatsink fan is redirected into the filament PTFE tube instead of being exhausted. Moist air is then released through the filter, if one is installed.
+- **Print progress and failure detection classifier**: A PyTorch model (transfer learning using MobileNetV3) and a separate YOLO model (AI_Piece_Locator) that detects the printed part and zooms in on it. Training images are organized into individual folders, each containing a `label.json` file specifying its class.
