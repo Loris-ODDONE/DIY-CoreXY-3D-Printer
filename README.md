@@ -16,9 +16,8 @@ Une imprimante 3D CoreXY que j'ai conçue et construite moi-même pour imprimer 
 </p>
 
 <p align="center">
-  <video src="Video/timelapse_eds_PLA_2h11m.gif" width="500" controls></video>
+  <img src="Video/timelapse_eds_PLA_2h11m.gif" width="500" alt="Timelapse d'une impression 3D">
 </p>
-
 **Chiffres clés de la V1**
 
 | Caisson chauffé | Plateau | Vitesse d'impression | Accélération max | Matériaux |
