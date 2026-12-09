@@ -11,13 +11,11 @@
 
 Une imprimante 3D CoreXY que j'ai conçue et construite moi-même pour imprimer à chaud. La V1, en contreplaqué, imprime déjà de l'ABS et du PETG. La V2, en profilé aluminium, est en préparation.
 
-<p align="center">
-  <img src="Pictures/20261201_165849.jpg" width="500" alt="Imprimante 3D CoreXY DIY – V1">
-</p>
+<div align="center">
+  <img src="Pictures/20261201_165849.jpg" width="48%" alt="Imprimante 3D CoreXY DIY – V1">
+  <img src="Video/timelapse_eds_PLA_2h11m.gif" width="48%" alt="Timelapse d'une impression 3D">
+</div>
 
-<p align="center">
-  <img src="Video/timelapse_eds_PLA_2h11m.gif" width="500" alt="Timelapse d'une impression 3D">
-</p>
 **Chiffres clés de la V1**
 
 | Caisson chauffé | Plateau | Vitesse d'impression | Accélération max | Matériaux |
