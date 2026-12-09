@@ -7,7 +7,7 @@
   </a>
 </div>
 
-# V2 : le profilé aluminium
+# V2 : Le profilé aluminium
 
 La V2 est la version en préparation de mon imprimante 3D CoreXY : un cadre en profilé aluminium, des moteurs hors du caisson chauffé, un plateau sur trois axes, une filtration de l'air, de l'aération pour le caisson, l'électronique à l'arrière et une meilleure optimisation de l'espace. Pour la V1, voir V1.
 
