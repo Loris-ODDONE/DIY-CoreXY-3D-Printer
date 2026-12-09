@@ -32,13 +32,13 @@ Je voulais une imprimante qui imprime à chaud, dessinée et construite par mes 
 
 Un caisson fermé en contreplaqué de 19 mm, avec un caisson chauffé et un plateau de 750 W en 230 V. C'est la version avec laquelle j'imprime aujourd'hui. Voir le détail : V1
 
-*\[Image à ajouter : photo de l'intérieur du caisson (tête, moteurs, plateau).\]*
+<p align="center">
+  <img src="Pictures/20260808_125403.jpg" width="500" alt="Imprimante 3D CoreXY DIY – V1">
+</p>
 
 ### V2 : profilé aluminium
 
 Un cadre en profilé aluminium, des moteurs sortis du caisson chauffé et refroidis par des ventilateurs, un plateau sur trois axes et une filtration de l'air. Elle est en préparation. Voir le détail : V2
-
-*\[Image à ajouter : rendu ou capture de la CAO de la V2 (vue d'ensemble).\]*
 
 |  | V1 (actuelle) | V2 (en préparation) |
 | --- | --- | --- |
